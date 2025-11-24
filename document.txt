@@ -1,0 +1,4 @@
+hello, world!
+This is a real-worl document editor example.
+	indented text after a tab space
+[Image: picture.jpg]
